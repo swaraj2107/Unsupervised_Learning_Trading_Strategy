@@ -70,7 +70,7 @@ This project implements a complete quantitative investment pipeline:
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/swaraj2107/Unsupervised_Learning_Trading_Strategy>
 cd quantitative-trading-pipeline
 
 # Create virtual environment (recommended)
@@ -260,8 +260,8 @@ Contributions are welcome! Please open an issue or submit a pull request with:
 
 ## 👤 Author
 
-**Swaroop** – Quantitative Researcher  
-GitHub: [@yourusername](https://github.com/yourusername)
+**Swaraj** – Quantitative Researcher  
+GitHub: [@swaraj2107](https://github.com/swaraj2107)
 
 ---
 
